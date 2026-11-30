@@ -4,6 +4,7 @@
   if (!SITE) return;
 
   var PAGE = document.body.getAttribute("data-page") || "home";
+  var BASE = document.body.getAttribute("data-base") || "";
 
   function resolve(path) {
     return path.split(".").reduce(function (value, key) {
@@ -40,7 +41,7 @@
       .map(function (item) {
         var active = item.href === current ? ' aria-current="page"' : "";
         return (
-          '<a href="' + escapeHTML(item.href) + '"' + active + ">" +
+          '<a href="' + escapeHTML(BASE + item.href) + '"' + active + ">" +
           escapeHTML(item.label) +
           "</a>"
         );
@@ -48,7 +49,7 @@
       .join("");
 
     header.innerHTML =
-      '<a class="brand" href="index.html">' + escapeHTML(SITE.name) + "</a>" +
+      '<a class="brand" href="' + BASE + 'index.html">' + escapeHTML(SITE.name) + "</a>" +
       '<nav class="site-nav" aria-label="Primary">' + links + "</nav>";
   }
 
@@ -108,7 +109,7 @@
       .map(function (item, index) {
         var number = String(index + 1).padStart(2, "0");
         return (
-          '<a class="entry" href="' + escapeHTML(item.href) + '">' +
+          '<a class="entry" href="' + escapeHTML(BASE + item.href) + '">' +
             '<span class="entry-index">' + number + "</span>" +
             '<span class="entry-body">' +
               '<span class="entry-title">' + escapeHTML(item.label) + "</span>" +
