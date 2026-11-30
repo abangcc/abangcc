@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alan Bang</title>
+    <meta
+      name="description"
+      content="Personal site of Alan Bang — designer and developer."
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="container">
+      <header class="site-header" data-header></header>
+
+      <main id="main">
+        <section class="hero">
+          <p class="eyebrow" data-bind="role"></p>
+          <h1 class="hero-title" data-bind="name"></h1>
+          <p class="lede" data-bind="tagline"></p>
+        </section>
+
+        <nav class="entry-list" aria-label="Sections" data-entries></nav>
+      </main>
+
+      <footer class="site-footer" data-footer></footer>
+    </div>
+
+    <script src="assets/site-data.js"></script>
+    <script src="assets/site.js"></script>
+  </body>
+</html>
