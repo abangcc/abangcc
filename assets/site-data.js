@@ -12,9 +12,9 @@ window.SITE = {
   email: "alan.bang@outlook.com",
 
   socials: [
-    { label: "GitHub", url: "https://github.com/your-handle" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/your-handle" },
-    { label: "X", url: "https://x.com/your-handle" },
+    { label: "GitHub", url: "https://github.com/abangcc" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/abangcc/" },
+    { label: "X", url: "https://x.com/abangcc8" },
     { label: "Email", url: "mailto:alan.bang@outlook.com" }
   ],
 
